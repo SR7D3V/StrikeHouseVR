@@ -1,0 +1,17 @@
+# Unreal generated folders (rebuilt automatically on the other machine)
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# IDE / OS
+.vs/
+.vscode/
+.idea/
+*.sln
+*.xcworkspace
+.DS_Store
+Thumbs.db
