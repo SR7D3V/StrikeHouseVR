@@ -28,7 +28,7 @@ These are for right-handed play. If you switch to left-handed in Settings, the c
 | Turn | Left stick, left or right |
 | Select | Point with your right hand and pull the trigger |
 | Check the score | Look at the back of your left hand |
-| Settings | Y or B |
+| Settings | **Y** or **B** |
 
 To play against Alex, walk up to him, select **Talk to Alex**, then **Challenge**.
 
